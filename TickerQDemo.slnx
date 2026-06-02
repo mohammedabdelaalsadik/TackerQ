@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TickerQDemo.Api/TickerQDemo.Api.csproj" />
+    <Project Path="src/TickerQDemo.Application/TickerQDemo.Application.csproj" />
+    <Project Path="src/TickerQDemo.Domain/TickerQDemo.Domain.csproj" />
+    <Project Path="src/TickerQDemo.Infrastructure/TickerQDemo.Infrastructure.csproj" />
+    <Project Path="src/TickerQDemo.Tests/TickerQDemo.Tests.csproj" />
+  </Folder>
+</Solution>
